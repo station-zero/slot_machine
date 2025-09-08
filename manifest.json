@@ -1,0 +1,24 @@
+{
+  "name": "Spin Master",
+  "short_name": "Spinmaster",
+  "theme_color": "#DA1925",
+  "background_color": "#DA1925",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "",
+  "start_url": "index.html",
+  "icons": [
+        {
+            "src": "images/icon_512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "images/icon_1024.png",
+            "sizes": "1024x1024",
+            "type": "image/png",
+            "purpose": "maskable"
+        }        
+    ]
+}
